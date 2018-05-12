@@ -1,2 +1,2 @@
-[CME](cme)
-[Design Patterns](design-patterns)
+* [CME](cme)
+* [Design Patterns](design-patterns)

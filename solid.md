@@ -5,7 +5,7 @@ O - Open closed principle
 * Open for extension but closed for modification
 
 L - Liskov substitution principle
-* Should be able to substitute a super class with a base class
+* Should always be able to substitute a base type with for a subtype
 
 I - Interface segregation principle
 * Split interfaces into smaller interfaces

@@ -8,6 +8,16 @@ L - Liskov substitution principle
 * Should be able to substitute a super class with a base class
 
 I - Interface segregation principle
+* Split interfaces into smaller interfaces
+* If you don't need to implement all methods of an interface, interface is too large
+* YAGNI
 
+D - Dependency inversion principle
+* High level modules should not depend on low level modules
+  * Both should be abstractions
+* Abstractions should not depend on details
+  * Details should depend on abstractions
+* Low level - relates to data storage
+* High level - manipulate low level information
 
 

@@ -9,3 +9,4 @@ In finance, a futures contract (more colloquially, futures) is a standardized fo
 [CME](https://www.google.com/search?q=cme+group+stock+price) trades on the NASDAQ
 
 [Chicago Mercantile Exchange](https://en.wikipedia.org/wiki/Chicago_Mercantile_Exchange)
+* The Merc, CBOT, NYMEX and COMEX are now markets owned by the CME Group.

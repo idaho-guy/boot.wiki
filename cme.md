@@ -9,7 +9,6 @@ In finance, a futures contract (more colloquially, futures) is a standardized fo
 [CME](https://www.google.com/search?q=cme+group+stock+price) trades on the NASDAQ
 
 [Chicago Mercantile Exchange](https://en.wikipedia.org/wiki/Chicago_Mercantile_Exchange)
-* The Merc, CBOT, NYMEX and COMEX are now markets owned by the CME Group.
 * On August 18, 2008, shareholders approved a merger with the New York Mercantile Exchange (NYMEX) and COMEX. The Merc, CBOT, NYMEX and COMEX are now markets owned by the CME Group.
 * COMEX is the primary futures and options market for trading metals such as gold, silver, copper and aluminum. Formerly known as the Commodity Exchange Inc., COMEX merged with the New York Mercantile Exchange (NYMEX) in 1994 and became the division responsible for metals trading.
 
